@@ -186,7 +186,7 @@
       </Part>
     <Staff id="1">
       <VBox>
-        <height>6.07959</height>
+        <height>8.37959</height>
         <boxAutoSize>0</boxAutoSize>
         <linkedMain/>
         <Text>
@@ -528,6 +528,16 @@
               <linkedMain/>
               <text>et</text>
               </Lyrics>
+            <Spanner type="Slur">
+              <Slur>
+                <linkedMain/>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
               <linkedMain/>
               <pitch>72</pitch>
@@ -544,6 +554,13 @@
               <linkedMain/>
               <text>hems</text>
               </Lyrics>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
               <linkedMain/>
               <pitch>70</pitch>
@@ -594,6 +611,17 @@
             <BeamMode>no</BeamMode>
             <dots>1</dots>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <linkedMain/>
+                <up>down</up>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Hook>
               <name>flag8thUp</name>
               <visible>0</visible>
@@ -609,6 +637,13 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Hook>
               <name>flag16thUp</name>
               <visible>0</visible>
@@ -888,7 +923,7 @@
         <voice>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Lyrics>
               <linkedMain/>
@@ -914,7 +949,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -924,7 +959,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Lyrics>
               <linkedMain/>
@@ -950,7 +985,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -1015,6 +1050,11 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
+            <Hook>
+              <name>flag8thUp</name>
+              <visible>0</visible>
+              </Hook>
+            <StemDirection>up</StemDirection>
             <Note>
               <linkedMain/>
               <pitch>70</pitch>
@@ -1025,6 +1065,11 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
+            <Hook>
+              <name>flag8thUp</name>
+              <visible>0</visible>
+              </Hook>
+            <StemDirection>up</StemDirection>
             <Note>
               <linkedMain/>
               <pitch>69</pitch>
@@ -1035,6 +1080,11 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
+            <Hook>
+              <name>flag8thUp</name>
+              <visible>0</visible>
+              </Hook>
+            <StemDirection>up</StemDirection>
             <Note>
               <linkedMain/>
               <pitch>67</pitch>
@@ -1045,6 +1095,11 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
+            <Hook>
+              <name>flag8thUp</name>
+              <visible>0</visible>
+              </Hook>
+            <StemDirection>up</StemDirection>
             <Note>
               <linkedMain/>
               <pitch>65</pitch>
@@ -1866,7 +1921,7 @@
         <voice>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -1876,7 +1931,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -1886,7 +1941,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -2222,6 +2277,17 @@
             <BeamMode>no</BeamMode>
             <dots>1</dots>
             <durationType>eighth</durationType>
+            <Spanner type="Slur">
+              <Slur>
+                <linkedMain/>
+                <up>down</up>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Stem>
               <visible>0</visible>
               </Stem>
@@ -2239,6 +2305,13 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Stem>
               <visible>0</visible>
               </Stem>
@@ -2491,6 +2564,7 @@
               </Hook>
             <Note>
               <linkedMain/>
+              <visible>0</visible>
               <pitch>46</pitch>
               <tpc>12</tpc>
               </Note>
@@ -2508,6 +2582,7 @@
               </Hook>
             <Note>
               <linkedMain/>
+              <visible>0</visible>
               <pitch>46</pitch>
               <tpc>12</tpc>
               </Note>
@@ -2525,6 +2600,7 @@
               </Hook>
             <Note>
               <linkedMain/>
+              <visible>0</visible>
               <pitch>46</pitch>
               <tpc>12</tpc>
               </Note>
@@ -2542,6 +2618,7 @@
               </Hook>
             <Note>
               <linkedMain/>
+              <visible>0</visible>
               <pitch>46</pitch>
               <tpc>12</tpc>
               </Note>
@@ -2563,7 +2640,7 @@
         <voice>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -2573,7 +2650,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -2583,7 +2660,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -2593,7 +2670,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -2969,6 +3046,16 @@
               <linkedMain/>
               <text>æ</text>
               </Lyrics>
+            <Spanner type="Slur">
+              <Slur>
+                <linkedMain/>
+                </Slur>
+              <next>
+                <location>
+                  <fractions>3/16</fractions>
+                  </location>
+                </next>
+              </Spanner>
             <Note>
               <linkedMain/>
               <pitch>46</pitch>
@@ -2979,6 +3066,13 @@
             <linkedMain/>
             <BeamMode>no</BeamMode>
             <durationType>16th</durationType>
+            <Spanner type="Slur">
+              <prev>
+                <location>
+                  <fractions>-3/16</fractions>
+                  </location>
+                </prev>
+              </Spanner>
             <Note>
               <linkedMain/>
               <pitch>48</pitch>
@@ -3441,7 +3535,7 @@
         <voice>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3451,7 +3545,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3461,7 +3555,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3481,7 +3575,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3491,7 +3585,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3501,7 +3595,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3538,7 +3632,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>begin</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3548,7 +3642,7 @@
             </Chord>
           <Chord>
             <linkedMain/>
-            <BeamMode>no</BeamMode>
+            <BeamMode>mid</BeamMode>
             <durationType>eighth</durationType>
             <Note>
               <linkedMain/>
@@ -3731,9 +3825,6 @@ A</longName>
         <Measure>
           <voice>
             <KeySig>
-              <linked>
-                <indexDiff>-5</indexDiff>
-                </linked>
               <accidental>-1</accidental>
               </KeySig>
             <TimeSig>
@@ -3743,21 +3834,17 @@ A</longName>
             <Tempo>
               <tempo>1.5</tempo>
               <followText>1</followText>
-              <linked>
-                <score>same</score>
-                <indexDiff>-6</indexDiff>
-                </linked>
               <text><b></b><font face="ScoreText"></font><b><font face="Edwin"></font> = 90</b></text>
               </Tempo>
             <Chord>
               <linked>
-                <indexDiff>1</indexDiff>
+                <indexDiff>3</indexDiff>
                 </linked>
               <BeamMode>no</BeamMode>
               <durationType>quarter</durationType>
               <Lyrics>
                 <linked>
-                  <indexDiff>1</indexDiff>
+                  <indexDiff>3</indexDiff>
                   </linked>
                 <text>1. Langt,</text>
                 </Lyrics>
@@ -3765,7 +3852,7 @@ A</longName>
                 <no>1</no>
                 <syllabic>begin</syllabic>
                 <linked>
-                  <indexDiff>1</indexDiff>
+                  <indexDiff>3</indexDiff>
                   </linked>
                 <text>2. Her</text>
                 </Lyrics>
@@ -3773,13 +3860,13 @@ A</longName>
                 <no>2</no>
                 <syllabic>begin</syllabic>
                 <linked>
-                  <indexDiff>1</indexDiff>
+                  <indexDiff>3</indexDiff>
                   </linked>
                 <text>3. Frem</text>
                 </Lyrics>
               <Note>
                 <linked>
-                  <indexDiff>1</indexDiff>
+                  <indexDiff>3</indexDiff>
                   </linked>
                 <pitch>65</pitch>
                 <tpc>13</tpc>
@@ -4002,6 +4089,17 @@ A</longName>
                   </linked>
                 <text>et</text>
                 </Lyrics>
+              <Spanner type="Slur">
+                <Slur>
+                  <linked>
+                    </linked>
+                  </Slur>
+                <next>
+                  <location>
+                    <fractions>3/16</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <Note>
                 <linked>
                   </linked>
@@ -4021,6 +4119,13 @@ A</longName>
                   </linked>
                 <text>hems</text>
                 </Lyrics>
+              <Spanner type="Slur">
+                <prev>
+                  <location>
+                    <fractions>-3/16</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
               <Note>
                 <linked>
                   </linked>
@@ -4262,7 +4367,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Lyrics>
                 <linked>
@@ -4293,7 +4398,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -4305,7 +4410,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Lyrics>
                 <linked>
@@ -4336,7 +4441,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -5340,6 +5445,18 @@ A</longName>
               <BeamMode>no</BeamMode>
               <dots>1</dots>
               <durationType>eighth</durationType>
+              <Spanner type="Slur">
+                <Slur>
+                  <linked>
+                    <indexDiff>4</indexDiff>
+                    </linked>
+                  </Slur>
+                <next>
+                  <location>
+                    <fractions>3/16</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <Hook>
                 <name>flag8thUp</name>
                 <visible>0</visible>
@@ -5350,6 +5467,7 @@ A</longName>
                   <location>
                     <voices>1</voices>
                     </location>
+                  <indexDiff>2</indexDiff>
                   </linked>
                 <pitch>69</pitch>
                 <tpc>17</tpc>
@@ -5363,6 +5481,13 @@ A</longName>
                 </linked>
               <BeamMode>no</BeamMode>
               <durationType>16th</durationType>
+              <Spanner type="Slur">
+                <prev>
+                  <location>
+                    <fractions>-3/16</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
               <Hook>
                 <name>flag16thUp</name>
                 <visible>0</visible>
@@ -6184,7 +6309,7 @@ A</longName>
                   <voices>1</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -6202,7 +6327,7 @@ A</longName>
                   <voices>1</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -6220,7 +6345,7 @@ A</longName>
                   <voices>1</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -6625,6 +6750,17 @@ A</longName>
               <BeamMode>no</BeamMode>
               <dots>1</dots>
               <durationType>eighth</durationType>
+              <Spanner type="Slur">
+                <Slur>
+                  <linked>
+                    </linked>
+                  </Slur>
+                <next>
+                  <location>
+                    <fractions>3/16</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <Note>
                 <linked>
                   </linked>
@@ -6637,6 +6773,13 @@ A</longName>
                 </linked>
               <BeamMode>no</BeamMode>
               <durationType>16th</durationType>
+              <Spanner type="Slur">
+                <prev>
+                  <location>
+                    <fractions>-3/16</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
               <Note>
                 <linked>
                   </linked>
@@ -7299,7 +7442,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -7311,7 +7454,7 @@ A</longName>
             <Chord>
               <linked>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -7642,11 +7785,24 @@ A</longName>
               <BeamMode>no</BeamMode>
               <dots>1</dots>
               <durationType>eighth</durationType>
+              <Spanner type="Slur">
+                <Slur>
+                  <linked>
+                    <indexDiff>1</indexDiff>
+                    </linked>
+                  </Slur>
+                <next>
+                  <location>
+                    <fractions>3/16</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <Note>
                 <linked>
                   <location>
                     <voices>3</voices>
                     </location>
+                  <indexDiff>1</indexDiff>
                   </linked>
                 <pitch>48</pitch>
                 <tpc>14</tpc>
@@ -7660,6 +7816,13 @@ A</longName>
                 </linked>
               <BeamMode>no</BeamMode>
               <durationType>16th</durationType>
+              <Spanner type="Slur">
+                <prev>
+                  <location>
+                    <fractions>-3/16</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
               <Note>
                 <linked>
                   <location>
@@ -7811,7 +7974,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -7829,7 +7992,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -7847,7 +8010,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -7865,7 +8028,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8152,6 +8315,7 @@ A</longName>
                   <location>
                     <voices>3</voices>
                     </location>
+                  <indexDiff>1</indexDiff>
                   </linked>
                 <pitch>46</pitch>
                 <tpc>12</tpc>
@@ -8549,7 +8713,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8567,7 +8731,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8585,7 +8749,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8621,7 +8785,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>begin</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8639,7 +8803,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>
@@ -8657,7 +8821,7 @@ A</longName>
                   <voices>3</voices>
                   </location>
                 </linked>
-              <BeamMode>no</BeamMode>
+              <BeamMode>mid</BeamMode>
               <durationType>eighth</durationType>
               <Note>
                 <linked>

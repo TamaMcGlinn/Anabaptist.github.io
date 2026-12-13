@@ -263,7 +263,7 @@
             </TimeSig>
           <StaffText>
             <linkedMain/>
-            <text>Slowly and softly</text>
+            <text>Langsomt og blidt</text>
             </StaffText>
           <Chord>
             <linkedMain/>
@@ -1180,7 +1180,7 @@
         <voice>
           <StaffText>
             <linkedMain/>
-            <text>Chorus </text>
+            <text>Kor:</text>
             </StaffText>
           <Chord>
             <linkedMain/>
@@ -1217,7 +1217,7 @@
             </Chord>
           <StaffText>
             <linkedMain/>
-            <text>Faster</text>
+            <text>Hurtigere</text>
             </StaffText>
           <Chord>
             <linkedMain/>
@@ -4747,7 +4747,7 @@
             <StaffText>
               <linked>
                 </linked>
-              <text>Slowly and softly</text>
+              <text>Langsomt og blidt</text>
               </StaffText>
             <Chord>
               <linked>
@@ -5523,7 +5523,7 @@
             <StaffText>
               <linked>
                 </linked>
-              <text>Chorus </text>
+              <text>Kor:</text>
               </StaffText>
             <Chord>
               <linked>
@@ -5567,7 +5567,7 @@
             <StaffText>
               <linked>
                 </linked>
-              <text>Faster</text>
+              <text>Hurtigere</text>
               </StaffText>
             <Chord>
               <linked>
@@ -7171,11 +7171,6 @@
                 </Note>
               </Chord>
             <Rest>
-              <linked>
-                <location>
-                  <voices>1</voices>
-                  </location>
-                </linked>
               <durationType>quarter</durationType>
               </Rest>
             </voice>
@@ -10185,11 +10180,6 @@
                 </Note>
               </Chord>
             <Rest>
-              <linked>
-                <location>
-                  <voices>1</voices>
-                  </location>
-                </linked>
               <durationType>quarter</durationType>
               </Rest>
             </voice>

@@ -196,6 +196,7 @@
           </Text>
         <Text>
           <linkedMain/>
+          <visible>0</visible>
           <style>Subtitle</style>
           <size>9</size>
           <text>&quot;quote&quot; ref</text>
@@ -2795,7 +2796,6 @@ B. Paludan-Mueller 1884
             <sigD>4</sigD>
             </TimeSig>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -2856,7 +2856,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -2911,7 +2910,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -2966,7 +2964,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3003,7 +3000,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3058,7 +3054,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3113,7 +3108,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3168,7 +3162,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3223,7 +3216,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3278,7 +3270,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3336,7 +3327,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3391,7 +3381,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3428,7 +3417,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3483,7 +3471,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3538,7 +3525,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3552,6 +3538,12 @@ B. Paludan-Mueller 1884
             <Spanner type="Slur">
               <Slur>
                 <linkedMain/>
+                <visible>0</visible>
+                <SlurSegment no="0">
+                  <o4 x="0" y="0.1"/>
+                  <visible>0</visible>
+                  </SlurSegment>
+                <up>up</up>
                 </Slur>
               <next>
                 <location>
@@ -3562,12 +3554,6 @@ B. Paludan-Mueller 1884
             <Spanner type="Slur">
               <Slur>
                 <linkedMain/>
-                <visible>0</visible>
-                <SlurSegment no="0">
-                  <o4 x="0" y="0.1"/>
-                  <visible>0</visible>
-                  </SlurSegment>
-                <up>up</up>
                 </Slur>
               <next>
                 <location>
@@ -3673,7 +3659,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3728,7 +3713,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3783,7 +3767,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3873,7 +3856,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3928,7 +3910,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -3965,7 +3946,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -4020,7 +4000,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -4135,7 +4114,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -4213,7 +4191,6 @@ B. Paludan-Mueller 1884
       <Measure>
         <voice>
           <Rest>
-            <linkedMain/>
             <visible>0</visible>
             <durationType>measure</durationType>
             <duration>3/4</duration>
@@ -4430,8 +4407,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>4. Hel</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4471,8 +4446,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>lig</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4527,8 +4500,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4548,8 +4519,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4588,8 +4557,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>dig</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4644,8 +4611,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4665,8 +4630,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4708,8 +4671,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>og</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4750,8 +4711,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>pris</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4794,8 +4753,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>sam</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4838,8 +4795,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>men</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4891,8 +4846,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4912,8 +4865,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -4949,8 +4900,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>Gud</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5003,8 +4952,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5024,8 +4971,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5065,8 +5010,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>der</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5110,8 +5053,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>væ</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5155,8 +5096,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>re</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5196,8 +5135,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>og</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5235,8 +5172,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>med</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5290,8 +5225,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5311,8 +5244,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5354,8 +5285,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>sus,</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5407,8 +5336,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </next>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5428,8 +5355,6 @@ B. Paludan-Mueller 1884
                     </location>
                   </prev>
                 </Spanner>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5466,8 +5391,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>og</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -5510,8 +5433,6 @@ B. Paludan-Mueller 1884
                   </linked>
                 <text>viis,</text>
                 </Lyrics>
-              <Stem>
-                </Stem>
               <Note>
                 <linked>
                   </linked>
@@ -8639,7 +8560,6 @@ B. Paludan-Mueller 1884
                     <location>
                       <voices>1</voices>
                       </location>
-                    <indexDiff>1</indexDiff>
                     </linked>
                   <visible>0</visible>
                   <SlurSegment no="0">
@@ -8659,7 +8579,6 @@ B. Paludan-Mueller 1884
                     <location>
                       <voices>1</voices>
                       </location>
-                    <indexDiff>-1</indexDiff>
                     </linked>
                   </Slur>
                 <next>
